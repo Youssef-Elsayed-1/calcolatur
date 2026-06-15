@@ -1,0 +1,58 @@
+body{
+    width: 100vh;
+    height: 100vh;
+background-image: linear-gradient(red, yellow, orange );
+
+}
+.contener{
+width: fit-content;
+height: 250px;
+background-color:  rgb(248, 100, 15);
+padding: 30px;
+gap: 5px;
+display: flex;
+align-items: flex-end;
+position: absolute;
+left: 50%;
+top: 50%;
+transform: translate(-50%,-50%);
+border-radius: 9px;
+box-shadow: -10px 10px 10px black ,10px -1px 10px white;
+ margin-top: 40px;
+padding-top: 60px;
+margin: 30px;
+
+}
+
+.texr-area{
+ margin-top: 4px;
+
+}
+.texr-area button{
+    width: 45px;
+    height: 40px;
+border-radius: 9px;
+border: none;
+font-size: 18px;
+font-weight: bold;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.texr-area button:hover{
+    background-color: black;
+    color: white;
+
+}
+.display-area{
+    width: 90%;
+    height: 70px;
+    background: #fff9f9;
+font-weight: bold;
+align-items: center;
+    position: absolute;
+    top: 10px;
+    left: 11px;
+display: flex;
+    border-radius: 8px;
+    padding: 3px;
+font-size: 24px;
+}
